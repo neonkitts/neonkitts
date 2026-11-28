@@ -6,6 +6,7 @@
 
 | Проект | Игровая идея и мой фокус | Посмотреть |
 | --- | --- | --- |
+| **MEDS** | Психологический хоррор от первого лица на Unreal Engine 5 (Blueprint и C++). Исследование квартиры и сюжетный выбор, который определяет следующую сцену. Проект в разработке. | [Концепция, механики и скриншоты](https://github.com/neonkitts/MEDS) |
 | **Алиса в Шизолесье** | Готический 2D-платформер: путь через сон, встречи, погоня, подземелье и возвращение домой. Концепция, история и требования — мои; реализация с помощью Codex. | [Играть в браузере](https://alice-in-schizoforest.vercel.app/) · [Дизайн](https://github.com/neonkitts/Alice-in-Schizoforest/blob/main/docs/GAME_DESIGN_RU.md) · [Репозиторий](https://github.com/neonkitts/Alice-in-Schizoforest) |
 | **Кусочек Океана… Порог сна 2** | Мрачный морской платформер по мотивам творчества исполнителя. История Андрея и богини гроз, бои с божествами и переход в другое измерение. Игра ещё дорабатывается. | [Играть в браузере](https://kusochek-okeana-porog-sna-2.vercel.app/) · [Репозиторий и скриншоты](https://github.com/neonkitts/Kusochek-Okeana-Porog-Sna-2) |
 | **Голубиные страсти, выпей Женя!** | Одиночное 3D-приключение на фестивале: исследование, диалоги, квесты, предметы и драки. В портфолио представлена готовая Windows-сборка. | [Windows-релиз](https://github.com/neonkitts/Golubinye-Strasti-Vypei-Zhenya/releases/tag/v2026.10.19) · [Описание](https://github.com/neonkitts/Golubinye-Strasti-Vypei-Zhenya) |
