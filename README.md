@@ -13,9 +13,31 @@
 | **Fairy Beer** | 2D-платформер с инвертированным управлением, seed-маршрутом и угрозой за бездействие. Я задала концепцию и требования, проверяла версии; код и часть материалов создавались с Codex. | [Windows-релиз](https://github.com/neonkitts/Probnyy-proekt-Unity/releases/tag/v2.2.0) · [Дизайн-кейс](https://github.com/neonkitts/Probnyy-proekt-Unity/blob/main/DESIGN_CASE_RU.md) |
 | **Game 1** | Учебный прототип движения и погони в Unity. Моя практика C#, анимационных параметров и связи игрока с пчелой через Zenject. Сцена ещё не готова как играбельное демо. | [Цель и критерии прототипа](https://github.com/neonkitts/Game-1/blob/main/docs/DESIGN_CASE_RU.md) · [Исходники](https://github.com/neonkitts/Game-1) |
 
-![Алиса в Шизолесье — игровой процесс](https://raw.githubusercontent.com/neonkitts/Alice-in-Schizoforest/main/Portfolio/gameplay.png)
+## Скриншоты проектов
 
-![Кусочек Океана… Порог сна 2 — встреча с богиней гроз](https://raw.githubusercontent.com/neonkitts/Kusochek-Okeana-Porog-Sna-2/main/screenshots/storm-goddess.jpg)
+### MEDS
+
+[![Квартира от первого лица](https://raw.githubusercontent.com/neonkitts/MEDS/main/apartment-explore.jpg)](https://github.com/neonkitts/MEDS)
+
+### Алиса в Шизолесье
+
+[![Игровой процесс](https://raw.githubusercontent.com/neonkitts/Alice-in-Schizoforest/main/Portfolio/gameplay.png)](https://github.com/neonkitts/Alice-in-Schizoforest)
+
+### Кусочек Океана… Порог сна 2
+
+[![Встреча с богиней гроз](https://raw.githubusercontent.com/neonkitts/Kusochek-Okeana-Porog-Sna-2/main/screenshots/storm-goddess.jpg)](https://github.com/neonkitts/Kusochek-Okeana-Porog-Sna-2)
+
+### Голубиные страсти, выпей Женя!
+
+[![Главная героиня на фестивале](https://raw.githubusercontent.com/neonkitts/Golubinye-Strasti-Vypei-Zhenya/main/screenshots/gameplay.png)](https://github.com/neonkitts/Golubinye-Strasti-Vypei-Zhenya)
+
+### Fairy Beer
+
+[![Игровой процесс](https://raw.githubusercontent.com/neonkitts/Probnyy-proekt-Unity/main/Portfolio/gameplay.png)](https://github.com/neonkitts/Probnyy-proekt-Unity)
+
+### Game 1
+
+Для учебного прототипа пока нет игрового скриншота. [Посмотреть разбор сцены](https://github.com/neonkitts/Game-1/blob/main/docs/PROJECT_REVIEW.md).
 
 ## Что показывают эти проекты
 
