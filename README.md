@@ -1,12 +1,16 @@
 # Zlatoslava Manko · Narrative Game Designer
 
+## 🎬 [СМОТРЕТЬ ГЕЙМПЛЕЙ MEDS — Unreal Engine 5](https://github.com/user-attachments/assets/122e041f-069b-48ac-8df4-da5c41d917df)
+
+[Страница проекта MEDS](https://github.com/neonkitts/MEDS#видеодемонстрация-meds)
+
 **Нарративный геймдизайнер и сценарист.** 1,5 года работы над невыпущенными игровыми проектами (сюжет, ветвления, диалоги, дизайн сцен и задания для художника и музыканта). Высшее образование в сфере журналистики, опыт копирайтинга и сценарной работы. Разрабатываю игровые структуры, квесты и механики. Работаю с Unity и C#, а также с Unreal Engine 5, Blueprint и C++. MEDS («Витаминки») разрабатываю параллельно как визуальную новеллу в команде инициативщиков и как отдельный психологический 3D-хоррор от первого лица на Unreal Engine 5. Использую Codex для технической реализации отдельных решений. Рассматриваю удалённую работу в narrative design и game writing. Английский — B1.
 
 ## MEDS — видеодемонстрация Unreal Engine 5
 
 https://github.com/user-attachments/assets/122e041f-069b-48ac-8df4-da5c41d917df
 
-[Открыть видео отдельно](https://github.com/user-attachments/assets/122e041f-069b-48ac-8df4-da5c41d917df) · [Скачать оригинал (MOV)](https://raw.githubusercontent.com/neonkitts/MEDS/main/MEDS_Gameplay_Demo.mov)
+**[▶ Смотреть видео](https://github.com/user-attachments/assets/122e041f-069b-48ac-8df4-da5c41d917df)** · [Скачать оригинал (MOV)](https://raw.githubusercontent.com/neonkitts/MEDS/main/MEDS_Gameplay_Demo.mov)
 
 ## Игры и кейсы
 
