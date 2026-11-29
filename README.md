@@ -4,7 +4,7 @@
 
 ## MEDS — видеодемонстрация Unreal Engine 5
 
-**[▶ Смотреть видеодемонстрацию MEDS (Gameplay Demo)](https://github.com/neonkitts/MEDS/blob/main/MEDS_Gameplay_Demo.mov)**
+**[▶ Видеодемонстрация MEDS (Gameplay Demo)](https://github.com/neonkitts/MEDS/blob/main/MEDS_Gameplay_Demo.mov)** · [Скачать видео напрямую (MOV)](https://raw.githubusercontent.com/neonkitts/MEDS/main/MEDS_Gameplay_Demo.mov)
 
 [![Кадр из MEDS — перейти к видеодемонстрации](https://raw.githubusercontent.com/neonkitts/MEDS/main/emilia-closeup.png)](https://github.com/neonkitts/MEDS/blob/main/MEDS_Gameplay_Demo.mov)
 
