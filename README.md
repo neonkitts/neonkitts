@@ -41,10 +41,6 @@ https://github.com/user-attachments/assets/122e041f-069b-48ac-8df4-da5c41d917df
 
 [![Главная героиня на фестивале](https://raw.githubusercontent.com/neonkitts/Golubinye-Strasti-Vypei-Zhenya/main/screenshots/gameplay.png)](https://github.com/neonkitts/Golubinye-Strasti-Vypei-Zhenya)
 
-### Fairy Beer
-
-[![Игровой процесс](https://raw.githubusercontent.com/neonkitts/Probnyy-proekt-Unity/main/Portfolio/gameplay.png)](https://github.com/neonkitts/Probnyy-proekt-Unity)
-
 ### Game 1
 
 Для учебного прототипа пока нет игрового скриншота. [Посмотреть разбор сцены](https://github.com/neonkitts/Game-1/blob/main/docs/PROJECT_REVIEW.md).
