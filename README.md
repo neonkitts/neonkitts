@@ -34,13 +34,14 @@ MEDS — история о человеке, для которого собст�
 ## Обучение и сертификаты
 
 - **HP — A Complete Guide to Game Design**, edX · Verified Certificate, 20.12.2026. [Проверить сертификат](https://courses.edx.org/certificates/e7e8b20cc9aa4e9c88127f734e076378).
-- **Microsoft Applied Skills — Get started with classes, properties, and methods in C#**, 2026. [Проверить квалификацию](https://learn.microsoft.com/ru-ru/users/77033559/credentials/applied-skill/get-started-with-classes-properties-and-methods-in-c-sharp).
+- **Microsoft Applied Skills — Get started with classes, properties, and methods in C#**, 2026. [Проверить квалификацию](https://learn.microsoft.com/api/credentials/share/ru-ru/77033559/DD8C393292ADA9DB?sharingId=BC98C3F47D6DEBC4).
+- **Microsoft Learn — Основные сведения о специальных возможностях в играх**, 21.12.2026. [Открыть подтверждение (PDF)](https://github.com/neonkitts/neonkitts.github.io/blob/main/game-accessibility.pdf).
 
 ## Скриншоты проектов
 
 ### MEDS
 
-[![Крупный план Эмилии в цирковой кат-сцене](https://raw.githubusercontent.com/neonkitts/MEDS/main/emilia-closeup.png)](https://github.com/neonkitts/MEDS)
+[![Александр у зеркала в ванной](https://raw.githubusercontent.com/neonkitts/MEDS/main/mirror.jpg)](https://github.com/neonkitts/MEDS)
 
 ### Алиса в Шизолесье
 
