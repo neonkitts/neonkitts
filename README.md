@@ -1,5 +1,7 @@
 # Zlatoslava Manko · Narrative & Gameplay Designer
 
+[Персональный сайт-портфолио / Portfolio](https://neonkitts.github.io/)
+
 Проектирую истории, игровые механики и сцены. 1,5 года занимаюсь собственными и некоммерческими игровыми проектами. По образованию журналист, есть опыт копирайтинга и сценарной работы.
 
 Для меня эмоция игрока — результат взаимодействия сюжета и механик. Важно не только рассказать историю, но и дать игроку прожить её через действия. Оцениваю сложность по тому, помогает ли она задуманному опыту или мешает ему.
@@ -31,11 +33,11 @@ MEDS — история о человеке, для которого собст�
 - [Fairy Beer](https://github.com/neonkitts/Fairy-Beer) — упражнение в проектировании игрового цикла, инвертированного управления и генерации маршрута. [Дизайн-кейс](https://github.com/neonkitts/Fairy-Beer/blob/main/DESIGN_CASE_RU.md) · [Windows 2.2.0](https://github.com/neonkitts/Fairy-Beer/releases/tag/v2.2.0).
 - [Game 1](https://github.com/neonkitts/Game-1) — учебная практика C#, движения, анимации и логики преследования. [Исходники и критерии готовности](https://github.com/neonkitts/Game-1/blob/main/docs/DESIGN_CASE_RU.md). Прототип в разработке.
 
-## Обучение и сертификаты
+## Обучение и квалификации
 
 - **HP — A Complete Guide to Game Design**, edX · Verified Certificate, 20.12.2026. [Проверить сертификат](https://courses.edx.org/certificates/e7e8b20cc9aa4e9c88127f734e076378).
 - **Microsoft Applied Skills — Get started with classes, properties, and methods in C#**, 2026. [Проверить квалификацию](https://learn.microsoft.com/api/credentials/share/ru-ru/77033559/DD8C393292ADA9DB?sharingId=BC98C3F47D6DEBC4).
-- **Microsoft Learn — Основные сведения о специальных возможностях в играх**, 21.12.2026. [Открыть подтверждение (PDF)](https://github.com/neonkitts/neonkitts.github.io/blob/main/game-accessibility.pdf).
+- **Microsoft Learn — Основные сведения о специальных возможностях в играх**, 21.12.2026 · завершённая учебная программа. [Открыть подтверждение (PDF)](https://github.com/neonkitts/neonkitts.github.io/blob/main/game-accessibility.pdf).
 
 ## Скриншоты проектов
 
